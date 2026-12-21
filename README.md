@@ -8,7 +8,7 @@ Connect your learning from throughout this course to the larger field of compute
 
 What do computer scientists do and why does it matter?
 
-Computer scientists design algorithms and software that analyze data to help solve complex real-world problems as efficiently as possible. This matters because there are many different problems that people face in their everyday lives that can be solved using software.
+Computer scientists design algorithms and software that analyze data to help solve complex real-world problems as efficiently as possible. This matters because there are many different problems that people face in their everyday lives that can be solved using software. Computer scientists are capable of solving these issues.
 
 How do I approach a problem as a computer scientist?
 
